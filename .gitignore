@@ -1,0 +1,5 @@
+.DS_Store
+.staticrypt.json
+
+# Unencrypted source files - do NOT commit
+QMUL/*.html
